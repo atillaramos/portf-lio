@@ -1,0 +1,127 @@
+body{
+    margin:0;
+    font-family:Arial, Helvetica, sans-serif;
+    background:#111;
+    color:white;
+}
+
+header{
+    background:#1e88e5;
+    text-align:center;
+    padding:40px;
+}
+
+nav{
+    background:#222;
+    text-align:center;
+    padding:15px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 15px;
+    font-weight:bold;
+}
+
+section{
+    max-width:900px;
+    margin:auto;
+    padding:40px 20px;
+}
+
+h2{
+    color:#1e88e5;
+}
+
+.projeto{
+    background:#222;
+    padding:20px;
+    margin:15px 0;
+    border-radius:10px;
+}
+
+footer{
+    background:#222;
+    text-align:center;
+    padding:20px;
+}
+
+button{
+    background:#040e16;
+    color:white;
+    border:none;
+    padding:12px 20px;
+    border-radius:5px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#1565c0;
+
+    
+}body.claro{
+    background: #f4f4f4;
+    color: #222;
+}
+
+body.claro header{
+    background: #2196f3;
+}
+
+body.claro nav{
+    background: #ffffff;
+}
+
+body.claro nav a{
+    color: #222;
+}
+
+body.claro .projeto{
+    background: #ffffff;
+    box-shadow: 0 0 10px rgba(0,0,0,.2);
+}
+
+body.claro footer{
+    background: #ffffff;
+}body{
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #111;
+    color: white;
+    transition: 0.3s;
+}
+
+header{
+    background: #020a11;
+}
+
+nav{
+    background: #222;
+}
+
+.projeto{
+    background: #222;
+}
+
+footer{
+    background: #222;
+}
+#tema{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    padding: 0;
+    background: #e6e8eb;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-size: 20px;
+    transition: 0.3s;
+}
+
+#tema:hover{
+    background: #1565c0;
+    transform: scale(1.1);
+}
